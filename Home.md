@@ -1,8 +1,6 @@
 Welcome to the python-k8s-demo-bmc wiki!
 
-As a high-performance platform, Bare Metal Cloud provides a flexible foundation for running and managing Kubernetes clusters. 
-
-Below are some technical guides on Kubernetes management. 
+Here you can find technical guides on Kubernetes management.
 
 ### Technical Guides
 
